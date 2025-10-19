@@ -1,0 +1,29 @@
+IMPORTANT: PDF Submission Note
+
+The mathematical derivations are available in the following formats:
+
+1. assignment2_derivations.html - Complete mathematical derivations with LaTeX formatting
+   (Exported from question2_mathematical_derivations.ipynb)
+
+2. assignment2.html - Clean mathematical summary with key results
+
+3. assignment2.md - Markdown source with all mathematical derivations
+
+For Gradescope PDF submission:
+- The HTML files can be opened in any browser and printed to PDF
+- Or submit the HTML file directly if Gradescope accepts it
+- All mathematical formulas are properly formatted with LaTeX
+
+The HTML files contain:
+✓ Complete derivations for Questions 2.1-2.4
+✓ Step-by-step mathematical work
+✓ Final boxed answers for all gradients
+✓ Training results and analysis
+✓ Model architecture and parameters summary
+
+Key Mathematical Results Summary:
+- Q2.1: ∂L/∂ŷ = (ŷ - y)/[ŷ(1-ŷ)]
+- Q2.2: ∂σ(z)/∂z = σ(z)(1-σ(z))
+- Q2.3: Single layer gradients derived
+- Q2.4: Complete two-layer backpropagation
+- Q5: Training results with real Twitter data

@@ -1,0 +1,11 @@
+CS 6120 Assignment 2 - Mathematical Derivations and Results
+
+See assignment2.html for complete mathematical derivations.
+
+Key Results:
+1. BCE Loss Gradient: (y_hat - y) / [y_hat(1-y_hat)]
+2. Sigmoid Gradient: sigma(z)(1 - sigma(z))
+3. Combined: y_hat - y
+
+All required functions implemented in assignment2.py
+Trained parameters saved in assignment2.pkl

@@ -1,0 +1,59 @@
+{
+  "2211.11315v1": {
+    "title": "Beyond Attentive Tokens: Incorporating Token Importance and Diversity for Efficient Vision Transformers",
+    "authors": [
+      "Sifan Long",
+      "Zhen Zhao",
+      "Jimin Pi",
+      "Shengsheng Wang",
+      "Jingdong Wang"
+    ],
+    "summary": "Vision transformers have achieved significant improvements on various vision\ntasks but their quadratic interactions between tokens significantly reduce\ncomputational efficiency. Many pruning methods have been proposed to remove\nredundant tokens for efficient vision transformers recently. However, existing\nstudies mainly focus on the token importance to preserve local attentive tokens\nbut completely ignore the global token diversity. In this paper, we emphasize\nthe cruciality of diverse global semantics and propose an efficient token\ndecoupling and merging method that can jointly consider the token importance\nand diversity for token pruning. According to the class token attention, we\ndecouple the attentive and inattentive tokens. In addition to preserving the\nmost discriminative local tokens, we merge similar inattentive tokens and match\nhomogeneous attentive tokens to maximize the token diversity. Despite its\nsimplicity, our method obtains a promising trade-off between model complexity\nand classification accuracy. On DeiT-S, our method reduces the FLOPs by 35%\nwith only a 0.2% accuracy drop. Notably, benefiting from maintaining the token\ndiversity, our method can even improve the accuracy of DeiT-T by 0.1% after\nreducing its FLOPs by 40%.",
+    "pdf_url": "http://arxiv.org/pdf/2211.11315v1",
+    "published": "2022-11-21"
+  },
+  "2305.08787v1": {
+    "title": "Comparing Variation in Tokenizer Outputs Using a Series of Problematic and Challenging Biomedical Sentences",
+    "authors": [
+      "Christopher Meaney",
+      "Therese A Stukel",
+      "Peter C Austin",
+      "Michael Escobar"
+    ],
+    "summary": "Background & Objective: Biomedical text data are increasingly available for\nresearch. Tokenization is an initial step in many biomedical text mining\npipelines. Tokenization is the process of parsing an input biomedical sentence\n(represented as a digital character sequence) into a discrete set of word/token\nsymbols, which convey focused semantic/syntactic meaning. The objective of this\nstudy is to explore variation in tokenizer outputs when applied across a series\nof challenging biomedical sentences.\n  Method: Diaz [2015] introduce 24 challenging example biomedical sentences for\ncomparing tokenizer performance. In this study, we descriptively explore\nvariation in outputs of eight tokenizers applied to each example biomedical\nsentence. The tokenizers compared in this study are the NLTK white space\ntokenizer, the NLTK Penn Tree Bank tokenizer, Spacy and SciSpacy tokenizers,\nStanza/Stanza-Craft tokenizers, the UDPipe tokenizer, and R-tokenizers.\n  Results: For many examples, tokenizers performed similarly effectively;\nhowever, for certain examples, there were meaningful variation in returned\noutputs. The white space tokenizer often performed differently than other\ntokenizers. We observed performance similarities for tokenizers implementing\nrule-based systems (e.g. pattern matching and regular expressions) and\ntokenizers implementing neural architectures for token classification.\nOftentimes, the challenging tokens resulting in the greatest variation in\noutputs, are those words which convey substantive and focused\nbiomedical/clinical meaning (e.g. x-ray, IL-10, TCR/CD3, CD4+ CD8+, and\n(Ca2+)-regulated).\n  Conclusion: When state-of-the-art, open-source tokenizers from Python and R\nwere applied to a series of challenging biomedical example sentences, we\nobserved subtle variation in the returned outputs.",
+    "pdf_url": "http://arxiv.org/pdf/2305.08787v1",
+    "published": "2023-05-15"
+  },
+  "2506.06446v1": {
+    "title": "Canonical Autoregressive Generation",
+    "authors": [
+      "Ivi Chatzi",
+      "Nina Corvelo Benz",
+      "Stratis Tsirtsis",
+      "Manuel Gomez-Rodriguez"
+    ],
+    "summary": "State of the art large language models are trained using large amounts of\ntokens derived from raw text using what is called a tokenizer. Crucially, the\ntokenizer determines the (token) vocabulary a model will use during inference\nas well as, in principle, the (token) language. This is because, while the\ntoken vocabulary may allow for different tokenizations of a string, the\ntokenizer always maps the string to only one of these tokenizations--the\ncanonical tokenization. However, multiple lines of empirical evidence suggest\nthat large language models do not always generate canonical token sequences,\nand this comes with several negative consequences. In this work, we first show\nthat, to generate a canonical token sequence, a model needs to generate\n(partial) canonical token sequences at each step of the autoregressive\ngeneration process underpinning its functioning. Building upon this theoretical\nresult, we introduce canonical sampling, a simple and efficient sampling method\nthat precludes a given model from generating non-canonical token sequences.\nFurther, we also show that, in comparison with standard sampling, the\ndistribution of token sequences generated using canonical sampling is provably\ncloser to the true distribution of token sequences used during training.",
+    "pdf_url": "http://arxiv.org/pdf/2506.06446v1",
+    "published": "2025-06-06"
+  },
+  "2410.17094v1": {
+    "title": "Team Ryu's Submission to SIGMORPHON 2024 Shared Task on Subword Tokenization",
+    "authors": [
+      "Zilong Li"
+    ],
+    "summary": "This papers presents the submission of team Ryu to the canceled SIGMORPHON\n2024 shared task on subword tokenization. My submission explores whether\nmorphological segmentation methods can be used as a part of subword tokenizers.\nI adopt two approaches: the statistical segmentation method Morfessor and a\ntransformer based sequence-to-sequence (seq2seq) segmentation model in\ntokenizers. The prediction results show that morphological segmentation could\nbe as effective as commonly used subword tokenizers. Additionally, I\ninvestigate how a tokenizer's vocabulary influences the performance of language\nmodels. A tokenizer with a balanced token frequency distribution tends to work\nbetter. A balanced token vocabulary can be achieved by keeping frequent words\nas unique tokens.",
+    "pdf_url": "http://arxiv.org/pdf/2410.17094v1",
+    "published": "2024-10-19"
+  },
+  "2507.03865v2": {
+    "title": "OrthoRank: Token Selection via Sink Token Orthogonality for Efficient LLM inference",
+    "authors": [
+      "Seungjun Shin",
+      "Jaehoon Oh",
+      "Dokwan Oh"
+    ],
+    "summary": "Attention mechanisms are central to the success of large language models\n(LLMs), enabling them to capture intricate token dependencies and implicitly\nassign importance to each token. Recent studies have revealed the sink token,\nwhich receives disproportionately high attention despite their limited semantic\nrole. In this paper, we first expand the relationship between the sink token\nand other tokens, moving beyond attention to explore their similarity in hidden\nstates, considering the layer depth. We observe that as the layers get deeper,\nthe cosine similarity between the normalized hidden states of the sink token\nand those of other tokens increases, and that the normalized hidden states of\nthe sink token exhibit negligible changes. These imply that other tokens\nconsistently are directed toward the sink token throughout the layers. Next, we\npropose a dynamic token selection method, called OrthoRank, using these\nfindings to select important tokens. Specifically, in a certain layer, we\ndefine token importance by the speed at which the token moves toward the sink\ntoken. This is converted into orthogonality with the sink token, meaning that\ntokens that are more orthogonal to the sink token are assigned greater\nimportance. Finally, through extensive experiments, we demonstrated that our\nmethod results in lower perplexity and higher zero-shot accuracy compared to\nlayer pruning methods at the same sparsity ratio with comparable throughput,\nwhile also achieving superior performance on LongBench.",
+    "pdf_url": "http://arxiv.org/pdf/2507.03865v2",
+    "published": "2025-07-05"
+  }
+}
